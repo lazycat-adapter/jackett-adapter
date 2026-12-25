@@ -1,15 +1,16 @@
 application:
   subdomain: jackett
   public_path:
-  - /api/v2.0/indexers/
+    - /api/v2.0/indexers/
   background_task: true
   routes:
-  - /=http://server.cloud.lazycat.app.jackett.lzcapp:9117
+    - /=http://server.cloud.lazycat.app.jackett.lzcapp:9117
 services:
   server:
     # 流水线 copy-image 后会改写为 registry.lazycat.cloud 官方引用
-    image: registry.lazycat.cloud/aixinyin/linuxserver/jackett:a83e610d090897dc
+    # upstream: docker.io/linuxserver/jackett:0.25.273@sha256:b06048fef572e263808a1b29c2ed54bc623f2a9677949c1edb3d9d71baa9e6c6
+    image: registry.lazycat.cloud/peter/linuxserver/jackett:56a1ba5fadbd61c6
     user: root
     binds:
-    - /lzcapp/var/home/.config:/config
-    - /lzcapp/var/jackett/blackhole:/downloads
+      - /lzcapp/var/home/.config:/config
+      - /lzcapp/var/jackett/blackhole:/downloads
