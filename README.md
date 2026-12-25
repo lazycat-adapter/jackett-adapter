@@ -1,2 +1,8 @@
 # jackett-adapter
-LazyCat adapter for jackett/jackett (Cloner c8dc1b02f912cfb467bef46ac5ff28a5a9c5fb7d6aac8b32095e0983ad3eed20)
+
+Jackett 种子索引代理（从 AXY520/lazycat-autopublish 灰度迁移试点）。
+
+- **商店包名**：`cloud.lazycat.app.jackett`
+- **上游项目**：https://github.com/Jackett/Jackett
+- **镜像来源**：`docker.io/linuxserver/jackett:{source_version}`
+- **发布引擎**：`lazycat-adapter/lazycat-action@v1`（`compat_check: strict`）
