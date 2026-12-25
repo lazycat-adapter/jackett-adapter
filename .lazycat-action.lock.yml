@@ -6,7 +6,7 @@ source:
     revision: 4dbfdb59062a6d08a0aacc65b1805fedf4a57370
     tag: v0.25.273
 fingerprint: sha256:e669872e1fb69b59f133bd92050ecee2e147ce08873d316fbcab9d1489923abc
-status: packaged
+status: submitted
 images:
     - id: server
       source_ref: docker.io/linuxserver/jackett:0.25.273@sha256:b06048fef572e263808a1b29c2ed54bc623f2a9677949c1edb3d9d71baa9e6c6
@@ -31,3 +31,18 @@ application:
 
         This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17880&view=logs).
 packaged_at: 2026-12-25T14:32:03.464736389Z
+reviews:
+    - id: 26283
+      source:
+        kind: git
+        version: 0.25.273
+        ref: refs/tags/v0.25.273
+        revision: 4dbfdb59062a6d08a0aacc65b1805fedf4a57370
+        tag: v0.25.273
+      fingerprint: sha256:e669872e1fb69b59f133bd92050ecee2e147ce08873d316fbcab9d1489923abc
+      application_version: 0.25.273
+      lpk_sha256: 8ffe91ac070bdc5af1ab04affac1325e065a55347a3d4522645a1633b4f0f49d
+      status: waiting
+      created_at: 2026-12-25T14:32:20.945Z
+      submitted_at: 2026-12-25T14:32:21.092160995Z
+      checked_at: 2026-12-25T14:32:21.092161436Z
