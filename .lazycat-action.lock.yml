@@ -1,36 +1,44 @@
 version: 2
 source:
     kind: git
-    version: 0.25.273
-    ref: refs/tags/v0.25.273
-    revision: 4dbfdb59062a6d08a0aacc65b1805fedf4a57370
-    tag: v0.25.273
-fingerprint: sha256:e669872e1fb69b59f133bd92050ecee2e147ce08873d316fbcab9d1489923abc
-status: submitted
+    version: 0.25.282
+    ref: refs/tags/v0.25.282
+    revision: f29e29c23ad9b598ea98cd219b192ae2b898fdeb
+    tag: v0.25.282
+fingerprint: sha256:54928f67374a285c262be4698edbf35afec28634dec5bc5b796e1d566204bfd4
+status: packaged
 images:
     - id: server
-      source_ref: docker.io/linuxserver/jackett:0.25.273@sha256:b06048fef572e263808a1b29c2ed54bc623f2a9677949c1edb3d9d71baa9e6c6
-      source_digest: sha256:b06048fef572e263808a1b29c2ed54bc623f2a9677949c1edb3d9d71baa9e6c6
-      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:56a1ba5fadbd61c6
+      source_ref: docker.io/linuxserver/jackett:0.25.282@sha256:b346c31baf5e9eef4fb8fbd300f51419dd83bad3b246685bd8a10daf608d2c6a
+      source_digest: sha256:b346c31baf5e9eef4fb8fbd300f51419dd83bad3b246685bd8a10daf608d2c6a
+      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:67f7101477f4f344
 application:
     package: cloud.lazycat.app.jackett
-    version: 0.25.273
-    lpk_sha256: 8ffe91ac070bdc5af1ab04affac1325e065a55347a3d4522645a1633b4f0f49d
+    version: 0.25.282
+    lpk_sha256: 119546bad5ac67b598f06863514e45fcd16946f0ca5dfca8aa386ceed94ef969
     changelog: |-
-        Upstream 0.25.273
+        Upstream 0.25.282
         ## Changes:
 
-        * 4dbfdb59062a6d08a0aacc65b1805fedf4a57370 world-torrent; nre alt domain
-        * 050c9487ac038c34eea503fd40ad4ef156e859d5 52bt: new domains
-        * 3802e401f3cc29c42d68fab38d09aad4c25129da cangbaoge: fix d41c1e151fd530d4a3fbed238dcf90559230d0e4 #16231
-        * d41c1e151fd530d4a3fbed238dcf90559230d0e4 cangbaoge: site replaced nexus with new engine. use torznab API. resolves #16231
-        * 325e707a57ea23d644cafd97b096a71f0b133878 assorted nexus: bump engine tag
-        * dd5e3eda1d97d1af159d312bfaa1516c456ef991 world-torrent: new domain
-        * 0f60ba79d8c5775833d4fa747d41705a1c74629c magnetcat: new alt domains
-        * 0aef95be2a99daf2cf6106564218b6680e65ac11 bluebird: update date handling.
+        * f29e29c23ad9b598ea98cd219b192ae2b898fdeb animeworld: -> 8.3.6
+        * 97c5f087cd722d0125c3296687002abbdd145018 hdbao-api  #15893
+        * 921700961d3ee97a03550042a6da735c66acea8b hdbao: removed. resolves #15893
+        * 594d62f1beaf4563587909f78de16321f7c64ee1 torrentbyte: removed. resolves #16997
+        * cc69f8b43f2ac667b3e3e34c7962837153ef87ac sportshd: removed. resolves #17303
+        * e21132187ccad19e5c67433efb87f668e0b32956 f1carreras: removed. resolves #15273
+        * e1bfba248c8789a00b1690d20843b9b8f3853a5e assorted nexus: bump engine tag
+        * 472095db3da75bcef9bc1d4d81f72603530f4b43 assorted nexus: bump engine tag
+        * 538fd45e3fc2d78a38cb1c3cc892309754ed0db9 world-torrent: new alt domain
+        * 8af3c6ffac73e578120f55bea9fb6148dbd09804 noname-club: new cat
+        <details><summary><b>See More</b></summary>
 
-        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17880&view=logs).
-packaged_at: 2026-12-25T14:32:03.464736389Z
+        * a5dec4403f232af3f7824b6f85d5a7cd92b95105 hdgalaktik: new size selector
+        * c65039d7e41b021c70604a1323c7f0f2897bf9ca extratorrent-st: new cat
+        * 652a13322086775cfa508c728a1fa47c97af2b58 add novahd-api #16236
+        * 9515c387e32a4975e2b34529bba7409995203fc5 assorted nexus: bump engine tag
+
+        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17889&view=logs).</details>
+packaged_at: 2026-12-26T13:57:11.602294408Z
 reviews:
     - id: 26283
       source:
