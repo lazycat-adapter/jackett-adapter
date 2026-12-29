@@ -1,34 +1,49 @@
 version: 2
 source:
     kind: git
-    version: 0.25.295
-    ref: refs/tags/v0.25.295
-    revision: ea878870af0d82b7e097bc224ffa06d56a131f94
-    tag: v0.25.295
-fingerprint: sha256:6946796500bcc6191f1428d55adb7caa969af005d5fcb168f7ed741f10f2a534
-status: submitted
+    version: 0.25.307
+    ref: refs/tags/v0.25.307
+    revision: 44c02ca6f11f96ddeff402f0f8a28252372b55b1
+    tag: v0.25.307
+fingerprint: sha256:4f8b43c67871e5892d66c0af6855e102279e36fc00217b1bacf46b07cd63d0e5
+status: packaged
 images:
     - id: server
-      source_ref: docker.io/linuxserver/jackett:0.25.295@sha256:ee763599f69b44215c4d2db8083e9d25d400c416d9d720ba71f4b2d710204b71
-      source_digest: sha256:ee763599f69b44215c4d2db8083e9d25d400c416d9d720ba71f4b2d710204b71
-      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:65d3665d61d9b640
+      source_ref: docker.io/linuxserver/jackett:0.25.307@sha256:39de8e60a891775ddcd1fd8408467355c7ec02525ada79aaa9dada20f43dd906
+      source_digest: sha256:39de8e60a891775ddcd1fd8408467355c7ec02525ada79aaa9dada20f43dd906
+      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:11f59a60a023f953
 application:
     package: cloud.lazycat.app.jackett
-    version: 0.25.295
-    lpk_sha256: 8a64f7af474bd9948007c7272bd89dbb6e64aaceac2975835e984f34e8523067
+    version: 0.25.307
+    lpk_sha256: aaf03218c0e5b5c91c159b195b28edd6ca19c08ee591e4601842287dc5c87676
     changelog: |-
-        Upstream 0.25.295
+        Upstream 0.25.307
         ## Changes:
 
-        * ea878870af0d82b7e097bc224ffa06d56a131f94 world-torrent: new alt domain
-        * 3d83d543c111d29053e6115f254a905ce0c0b0a5 lostfilm: use the login form endpoint and encode credentials before form serialization (#17372)
-        * bfb8647e05e05b6d2a5307a7d142116314c6688e dontorrent: improve titles [ #17368 ]
-        * ba57e948c2a654920171377dca6c2a3bcefdd3af world-torrent: new alt domain
-        * b6c505775ac1f66c2c796471558ae7b36809c69e unbreakable: update doku cat
-        * e5b8502972b64ef2b360ecfd2c41796f59a3692f bitporn: bump engine tag
+        * 44c02ca6f11f96ddeff402f0f8a28252372b55b1 world-torrent; drop dup legacylink
+        * 9599402dcc6abb1a3442aed8936cacefc964bb7e world-torrent: new alt domains
+        * b5c62eda4e408215a04730668d4c4f0a22aad5ac torrenttip: bump domain
+        * 2b2dca9e80b7a4e8b98754290ad5fbebdbc47407 torrentsome: bump domain
+        * d3291fce8a8401029e49634b6f6cded88dc3a713 52bt: new domains
+        * e4cda0f579fc35e8f92ab78b3adc34fc7cf5bec8 myspleen-api: tidy up
+        * 4357b8a48ee3cd5c542840ebeb15d04eb72db393 shadow: new domain
+        * 919371d9c0444e694629ad0be984a9e7a8516331 assorted torznab indexers: switch to better method for selecting second cat
+        * 37eadb0d2d9b1dbd2b9139fe822b6f9858320632 MySpleen: Add API indexer (#17371)
+        * c2b5646b2385f81893f07ac2d44731b342286d69 turktorrent: new TLD
+        <details><summary><b>See More</b></summary>
 
-        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17902&view=logs).
-packaged_at: 2026-12-27T14:12:53.913738894Z
+        * ebb929fd71af9aa34377f90e2de86d28b618c348 tamilmv: new TLD
+        * 32422a48a36ba3bb3312e27e9f5ae6328bee0b82 world-torrent: new alt domain
+        * 47fe73851b6d69f3a99703889ef882cd8c95d425 magnetcat: new alt domains
+        * 73b45220064feca8f53e8b02ad294f41b92388c9 eztv: readme  #16278
+        * 5053c0fc312a883380fa6628373ff0f9920b7850 c411: add alternative .tw domain
+        * b1ef9a67087c1f73ce5514e6f272f1685b9859d0 eztv: removed, every link is a malware. resolves #16278
+        * f4f04a05ac80cac93ba86b59d55dea1bf9bb3d49 cardigann: simplify `.Today.Year`
+        * 14f03c47c2f15653972a5921804869d177ae4554 Update README.md
+        * 1130e95736a49d4bbbe0813ff72457fed380b142 acgrip: -> xml resolves #9367
+
+        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17914&view=logs).</details>
+packaged_at: 2026-12-29T02:08:08.933180959Z
 reviews:
     - id: 26283
       source:
@@ -70,7 +85,7 @@ reviews:
       fingerprint: sha256:6946796500bcc6191f1428d55adb7caa969af005d5fcb168f7ed741f10f2a534
       application_version: 0.25.295
       lpk_sha256: 8a64f7af474bd9948007c7272bd89dbb6e64aaceac2975835e984f34e8523067
-      status: waiting
+      status: approved
       created_at: 2026-12-27T14:13:14.546Z
       submitted_at: 2026-12-27T14:13:14.694556549Z
-      checked_at: 2026-12-27T14:13:14.694557371Z
+      checked_at: 2026-12-29T02:07:12.886489925Z

@@ -8,8 +8,8 @@ application:
 services:
   server:
     # 流水线 copy-image 后会改写为 registry.lazycat.cloud 官方引用
-    # upstream: docker.io/linuxserver/jackett:0.25.295@sha256:ee763599f69b44215c4d2db8083e9d25d400c416d9d720ba71f4b2d710204b71
-    image: registry.lazycat.cloud/peter/linuxserver/jackett:65d3665d61d9b640
+    # upstream: docker.io/linuxserver/jackett:0.25.307@sha256:39de8e60a891775ddcd1fd8408467355c7ec02525ada79aaa9dada20f43dd906
+    image: registry.lazycat.cloud/peter/linuxserver/jackett:11f59a60a023f953
     user: root
     binds:
       - /lzcapp/var/home/.config:/config
