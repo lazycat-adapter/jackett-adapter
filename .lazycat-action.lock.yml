@@ -6,7 +6,7 @@ source:
     revision: fce469ffe1dbe71a2d15fce92c8921f1127b67bc
     tag: v0.25.360
 fingerprint: sha256:14a1019a7e42ca3980985465dac3861bcd7afede0b8623104beb1280cb92bedc
-status: packaged
+status: submitted
 images:
     - id: server
       source_ref: docker.io/linuxserver/jackett:0.25.360@sha256:efbd766773d18b27e9663c98fd94bce3c5967c3216e1f802b7d942913fba841a
@@ -110,3 +110,17 @@ reviews:
       created_at: 2026-12-29T15:46:26.472Z
       submitted_at: 2026-12-29T15:46:26.600190909Z
       checked_at: 2026-12-30T14:50:47.082064726Z
+    - id: 26864
+      source:
+        kind: git
+        version: 0.25.360
+        ref: refs/tags/v0.25.360
+        revision: fce469ffe1dbe71a2d15fce92c8921f1127b67bc
+        tag: v0.25.360
+      fingerprint: sha256:14a1019a7e42ca3980985465dac3861bcd7afede0b8623104beb1280cb92bedc
+      application_version: 0.25.360
+      lpk_sha256: ad03b2309194497ef9d405327d76ca07d7b27a99449477ff2ecbac33a9612b70
+      status: waiting
+      created_at: 2026-12-30T14:53:39.733Z
+      submitted_at: 2026-12-30T14:53:39.910353438Z
+      checked_at: 2026-12-30T14:53:39.910354015Z
