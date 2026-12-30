@@ -1,34 +1,41 @@
 version: 2
 source:
     kind: git
-    version: 0.25.350
-    ref: refs/tags/v0.25.350
-    revision: 7c07d197d180b5a02400220845b72a04959fd422
-    tag: v0.25.350
-fingerprint: sha256:1b8568126b6834ee7f3fca878b25be0313fa43f56c624eeeebec6bbbb1ffa19e
-status: submitted
+    version: 0.25.360
+    ref: refs/tags/v0.25.360
+    revision: fce469ffe1dbe71a2d15fce92c8921f1127b67bc
+    tag: v0.25.360
+fingerprint: sha256:14a1019a7e42ca3980985465dac3861bcd7afede0b8623104beb1280cb92bedc
+status: packaged
 images:
     - id: server
-      source_ref: docker.io/linuxserver/jackett:0.25.350@sha256:9b016d0cdfda52f682b420415037230354bacf02bb638d458ce9545a2564c271
-      source_digest: sha256:9b016d0cdfda52f682b420415037230354bacf02bb638d458ce9545a2564c271
-      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:073662eb6b57fc77
+      source_ref: docker.io/linuxserver/jackett:0.25.360@sha256:efbd766773d18b27e9663c98fd94bce3c5967c3216e1f802b7d942913fba841a
+      source_digest: sha256:efbd766773d18b27e9663c98fd94bce3c5967c3216e1f802b7d942913fba841a
+      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:25b3b9eaa4bf7784
 application:
     package: cloud.lazycat.app.jackett
-    version: 0.25.350
-    lpk_sha256: 89f13ff654325c36e49f173efc5bd82cc16e9018009b75240eb76f0cd57c6b3d
+    version: 0.25.360
+    lpk_sha256: ad03b2309194497ef9d405327d76ca07d7b27a99449477ff2ecbac33a9612b70
     changelog: |-
-        Upstream 0.25.350
+        Upstream 0.25.360
         ## Changes:
 
-        * 7c07d197d180b5a02400220845b72a04959fd422 best-torrents: update login, keywordless search and cat detection. resolves #17373
-        * 563097f348cd0523ad46e62c4dac73c235ab01ff byrutor: add referer resolves #9867
-        * 303e6c4aa4c6ef993381e00e68963bc10364cd9e assorted unit3d: if DLVF unmatched default to not-freeleech
-        * 1fce482ec5fd58316829333396590ff9724dc57b lesaloon: update request delay, add minimum seed time (#17384)
-        * 5e3de91a9e9c54657169e98088cb697590cd7212 bitbazis: new login test selector resolves #17382
-        * 59804b13184246933fedc2c11313a8b868229ebb gay-torrents: new cats
+        * fce469ffe1dbe71a2d15fce92c8921f1127b67bc Cardigann: add field peers resolves #17375 (#17378)
+        * 92ce2d3e9c1ebf6c5b42058bfd957ba0866de556 audionews: update login resolves #4181
+        * af0be232c4728ac74f22a6d33675b59416999443 Update Program.cs
+        * f9842909f9bae700d121f2b51677f7d1e4c4d51e arabscene: removed. resolves #6753
+        * 303d41f1846ff5276010477484a30d0341aea508 zrpt: removed. resolves #16592
+        * c03d348f658a7ef07e453c3ce66bd32595f018d3 0dayfiles: removed. resolves #17060
+        * b9b7f1420dab28d6e6ce5cbce6a76739074b7e3b cathoderaytube: removed. resolves #12215
+        * 05173aefa64496b6f64f0b451963f7d3efb72e82 hd-unit3d: removed. resolves #13246
+        * c88e870340b60bf34aa452d5857d1cf3f0335997 mesevilag: removed. resolves #10201
+        * dbfdaab4ec20b50d63a99b2743c34204f5931181 bookvault: new cats
+        <details><summary><b>See More</b></summary>
 
-        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17957&view=logs).
-packaged_at: 2026-12-29T15:46:10.957771338Z
+        * d34a334d4aeb5a469caaf79ddcb4a17dc0792d63 teamflix: new cat
+
+        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17967&view=logs).</details>
+packaged_at: 2026-12-30T14:53:17.187168777Z
 reviews:
     - id: 26283
       source:
@@ -99,7 +106,7 @@ reviews:
       fingerprint: sha256:1b8568126b6834ee7f3fca878b25be0313fa43f56c624eeeebec6bbbb1ffa19e
       application_version: 0.25.350
       lpk_sha256: 89f13ff654325c36e49f173efc5bd82cc16e9018009b75240eb76f0cd57c6b3d
-      status: waiting
+      status: approved
       created_at: 2026-12-29T15:46:26.472Z
       submitted_at: 2026-12-29T15:46:26.600190909Z
-      checked_at: 2026-12-29T15:46:26.600191457Z
+      checked_at: 2026-12-30T14:50:47.082064726Z
