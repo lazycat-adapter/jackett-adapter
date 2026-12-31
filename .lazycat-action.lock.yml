@@ -1,41 +1,42 @@
 version: 2
 source:
     kind: git
-    version: 0.25.360
-    ref: refs/tags/v0.25.360
-    revision: fce469ffe1dbe71a2d15fce92c8921f1127b67bc
-    tag: v0.25.360
-fingerprint: sha256:14a1019a7e42ca3980985465dac3861bcd7afede0b8623104beb1280cb92bedc
-status: submitted
+    version: 0.25.388
+    ref: refs/tags/v0.25.388
+    revision: 5d40d9a51150aa642b0fee70d8ffcc11f64ddfa7
+    tag: v0.25.388
+fingerprint: sha256:b2c1b82b3b373084fb5342a7102d53fa2c89b8c41da31a8e3f476c9424f9e968
+status: packaged
 images:
     - id: server
-      source_ref: docker.io/linuxserver/jackett:0.25.360@sha256:efbd766773d18b27e9663c98fd94bce3c5967c3216e1f802b7d942913fba841a
-      source_digest: sha256:efbd766773d18b27e9663c98fd94bce3c5967c3216e1f802b7d942913fba841a
-      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:25b3b9eaa4bf7784
+      source_ref: docker.io/linuxserver/jackett:0.25.388@sha256:a89f81fb6eda955c08b6e7eebfca777b939d9e14af18aa3d94013eaf0e234a1f
+      source_digest: sha256:a89f81fb6eda955c08b6e7eebfca777b939d9e14af18aa3d94013eaf0e234a1f
+      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:c139e01aad334e58
 application:
     package: cloud.lazycat.app.jackett
-    version: 0.25.360
-    lpk_sha256: ad03b2309194497ef9d405327d76ca07d7b27a99449477ff2ecbac33a9612b70
+    version: 0.25.388
+    lpk_sha256: 410782e2c71b69332dfdbc05c879409795ecc97a9dfe5c75a39ce617a8271ddd
     changelog: |-
-        Upstream 0.25.360
+        Upstream 0.25.388
         ## Changes:
 
-        * fce469ffe1dbe71a2d15fce92c8921f1127b67bc Cardigann: add field peers resolves #17375 (#17378)
-        * 92ce2d3e9c1ebf6c5b42058bfd957ba0866de556 audionews: update login resolves #4181
-        * af0be232c4728ac74f22a6d33675b59416999443 Update Program.cs
-        * f9842909f9bae700d121f2b51677f7d1e4c4d51e arabscene: removed. resolves #6753
-        * 303d41f1846ff5276010477484a30d0341aea508 zrpt: removed. resolves #16592
-        * c03d348f658a7ef07e453c3ce66bd32595f018d3 0dayfiles: removed. resolves #17060
-        * b9b7f1420dab28d6e6ce5cbce6a76739074b7e3b cathoderaytube: removed. resolves #12215
-        * 05173aefa64496b6f64f0b451963f7d3efb72e82 hd-unit3d: removed. resolves #13246
-        * c88e870340b60bf34aa452d5857d1cf3f0335997 mesevilag: removed. resolves #10201
-        * dbfdaab4ec20b50d63a99b2743c34204f5931181 bookvault: new cats
+        * 5d40d9a51150aa642b0fee70d8ffcc11f64ddfa7 52bt: new domains
+        * 44b985a046d9a92ab879c3076a8179d802c895cc 97d: add official mirrors (#17390)
+        * 11a6543f7dddbe1b5016f55cfd24819700a3cd28 libble: tidyup
+        * b0d01874b84c56850bdb5c8a773695ce4413a668 httpclient: increase timeout to flaresolverr's max timeout if greater than default (#17393)
+        * d98e8dec35e414b280d11907635679a802603b3b world-torrent: update cat
+        * ef9869aec934fa3bb5cb904836017cbcb9016c08 magnetcat: new alt domains
+        * 11a09168ee59c271d082466af0b8b47fcd995e0b tamilmv: new TLD
+        * d58e4117d32a226a02b17a4b48d77dbdf9672470 bluebird: update freeleech flags and add config info about Premier theme required. resolves #17387
+        * 5c86656737e4a5ae3327100abdcf9080345b7a67 update pull request template
+        * f7b57f590831575cec7d8da4299bee7e2a54ebcf libble: switch to API (#17392)
         <details><summary><b>See More</b></summary>
 
-        * d34a334d4aeb5a469caaf79ddcb4a17dc0792d63 teamflix: new cat
+        * 9a877bfa7bfa42818e2650a72e6925f979a66ca2 orpheus: increase rate limit to 10s (#17391)
+        * 8246eb78bfb58e4b87e397a59d3123fbffae9f5c update schema docs (#17388)
 
-        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17967&view=logs).</details>
-packaged_at: 2026-12-30T14:53:17.187168777Z
+        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17995&view=logs).</details>
+packaged_at: 2026-12-31T23:57:52.733341153Z
 reviews:
     - id: 26283
       source:
@@ -120,7 +121,7 @@ reviews:
       fingerprint: sha256:14a1019a7e42ca3980985465dac3861bcd7afede0b8623104beb1280cb92bedc
       application_version: 0.25.360
       lpk_sha256: ad03b2309194497ef9d405327d76ca07d7b27a99449477ff2ecbac33a9612b70
-      status: waiting
+      status: approved
       created_at: 2026-12-30T14:53:39.733Z
       submitted_at: 2026-12-30T14:53:39.910353438Z
-      checked_at: 2026-12-30T14:53:39.910354015Z
+      checked_at: 2026-12-31T23:57:05.215814325Z
