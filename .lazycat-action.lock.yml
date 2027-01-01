@@ -1,42 +1,46 @@
 version: 2
 source:
     kind: git
-    version: 0.25.388
-    ref: refs/tags/v0.25.388
-    revision: 5d40d9a51150aa642b0fee70d8ffcc11f64ddfa7
-    tag: v0.25.388
-fingerprint: sha256:b2c1b82b3b373084fb5342a7102d53fa2c89b8c41da31a8e3f476c9424f9e968
-status: submitted
+    version: 0.25.407
+    ref: refs/tags/v0.25.407
+    revision: 615c744175e0b17acdf06f94ddd75e4e03b63fe4
+    tag: v0.25.407
+fingerprint: sha256:68b41a59c86a430e552312a24391a8acaa96241706f5e592f43e068c7b705d76
+status: packaged
 images:
     - id: server
-      source_ref: docker.io/linuxserver/jackett:0.25.388@sha256:a89f81fb6eda955c08b6e7eebfca777b939d9e14af18aa3d94013eaf0e234a1f
-      source_digest: sha256:a89f81fb6eda955c08b6e7eebfca777b939d9e14af18aa3d94013eaf0e234a1f
-      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:c139e01aad334e58
+      source_ref: docker.io/linuxserver/jackett:0.25.407@sha256:43590f33b44d1212753c890e2655f56ab4531ed2992601837b3e423536b936a5
+      source_digest: sha256:43590f33b44d1212753c890e2655f56ab4531ed2992601837b3e423536b936a5
+      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:76b647c6b42d79f0
 application:
     package: cloud.lazycat.app.jackett
-    version: 0.25.388
-    lpk_sha256: 410782e2c71b69332dfdbc05c879409795ecc97a9dfe5c75a39ce617a8271ddd
+    version: 0.25.407
+    lpk_sha256: e068405a8cdbc0d4f4c46d97439f540e8c4c39918ae1d9bb1b5c30150485ae3d
     changelog: |-
-        Upstream 0.25.388
+        Upstream 0.25.407
         ## Changes:
 
-        * 5d40d9a51150aa642b0fee70d8ffcc11f64ddfa7 52bt: new domains
-        * 44b985a046d9a92ab879c3076a8179d802c895cc 97d: add official mirrors (#17390)
-        * 11a6543f7dddbe1b5016f55cfd24819700a3cd28 libble: tidyup
-        * b0d01874b84c56850bdb5c8a773695ce4413a668 httpclient: increase timeout to flaresolverr's max timeout if greater than default (#17393)
-        * d98e8dec35e414b280d11907635679a802603b3b world-torrent: update cat
-        * ef9869aec934fa3bb5cb904836017cbcb9016c08 magnetcat: new alt domains
-        * 11a09168ee59c271d082466af0b8b47fcd995e0b tamilmv: new TLD
-        * d58e4117d32a226a02b17a4b48d77dbdf9672470 bluebird: update freeleech flags and add config info about Premier theme required. resolves #17387
-        * 5c86656737e4a5ae3327100abdcf9080345b7a67 update pull request template
-        * f7b57f590831575cec7d8da4299bee7e2a54ebcf libble: switch to API (#17392)
+        * 615c744175e0b17acdf06f94ddd75e4e03b63fe4 retrotoon: when not t=movie or t=tvsearch then use t=search resolves #17399
+        * e9ae0b4830031c7bba72a2f04ecc827fdd438540 Update DateTimeUtilTests.cs
+        * 6467daf76ff2840f3fe3ca71a3a3e234e56fe7e3 Update CardigannIndexerHtmlTests.cs
+        * 25752bcfae753fb18751fbce840dab8e219bb3d2 krazyzone: ypdate cat, drop exp CA
+        * ece43857455d207adc84fb161ef098aa926e2eb1 add krazyzone-api resolves #12623
+        * 302ac0fc33385d95a63ad8ed45d205db020c309a add fyqtracker a French site. resolves #17397
+        * 8e7fba6029e76f352754530e7fcd99d948041710 Update seeduction.yml
+        * 986664af3e4fd60d1fd57222b02253a9ce1fe9f2 Rename Seeduction.yml to seeduction.yml (#17398)
+        * a503f4436f74602237e16eee8e61eb06cb30b9e2 Update Seeduction.yml
+        * 785a26911862aa7bd40fbf77e399aa659bfa07af Update Seeduction.yml
         <details><summary><b>See More</b></summary>
 
-        * 9a877bfa7bfa42818e2650a72e6925f979a66ca2 orpheus: increase rate limit to 10s (#17391)
-        * 8246eb78bfb58e4b87e397a59d3123fbffae9f5c update schema docs (#17388)
+        * 76b26775db99f06998099fb6a22eb9b1f573119a seeduction: oops, wrong version. resolves #17396
+        * b5aa3d9ce04707571ee6119ca61bcf8794a65573 btdirectory: new alt TLD
+        * 599ad9949a0b387b4cc15bfbbe1f50840ab34147 add seeduction a French site. resolves #17396
+        * a098c4c52c6d1a0ea00383934796ae25d33e6c7e opencd: update selectors resolves #11524
+        * bbe25d42bd040ac16911de2c156c34aac463627c novapt-api: oops, copy/paste domain error
+        * aaac6ecdb1d1a434cce26763548935bf4e826de6 arabp2p: fix missing results, movie titles and download limit (#17394)
 
-        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=17995&view=logs).</details>
-packaged_at: 2026-12-31T23:57:52.733341153Z
+        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=18014&view=logs).</details>
+packaged_at: 2027-01-01T15:31:58.522128239Z
 reviews:
     - id: 26283
       source:
