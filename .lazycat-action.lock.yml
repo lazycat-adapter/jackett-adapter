@@ -1,46 +1,44 @@
 version: 2
 source:
     kind: git
-    version: 0.25.407
-    ref: refs/tags/v0.25.407
-    revision: 615c744175e0b17acdf06f94ddd75e4e03b63fe4
-    tag: v0.25.407
-fingerprint: sha256:68b41a59c86a430e552312a24391a8acaa96241706f5e592f43e068c7b705d76
-status: submitted
+    version: 0.25.436
+    ref: refs/tags/v0.25.436
+    revision: 2a70c4ca16ea023e9ca21e4d053f797729331377
+    tag: v0.25.436
+fingerprint: sha256:ed79c405f33947905dccd0b7e30645683bbe94f5d334e6318307c475285a4c7f
+status: packaged
 images:
     - id: server
-      source_ref: docker.io/linuxserver/jackett:0.25.407@sha256:43590f33b44d1212753c890e2655f56ab4531ed2992601837b3e423536b936a5
-      source_digest: sha256:43590f33b44d1212753c890e2655f56ab4531ed2992601837b3e423536b936a5
-      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:76b647c6b42d79f0
+      source_ref: docker.io/linuxserver/jackett:0.25.436@sha256:f8cfcf63ac62c436b5cf761c597c45ac6b64dfd516f62c1410d7302b91a0de69
+      source_digest: sha256:f8cfcf63ac62c436b5cf761c597c45ac6b64dfd516f62c1410d7302b91a0de69
+      runtime_ref: registry.lazycat.cloud/peter/linuxserver/jackett:f90c24a84b85643c
 application:
     package: cloud.lazycat.app.jackett
-    version: 0.25.407
-    lpk_sha256: e068405a8cdbc0d4f4c46d97439f540e8c4c39918ae1d9bb1b5c30150485ae3d
+    version: 0.25.436
+    lpk_sha256: aae5f3974ab05acc6c83a8e6b89835eac37d3797f9b301b58fe126f4d3fa951f
     changelog: |-
-        Upstream 0.25.407
+        Upstream 0.25.436
         ## Changes:
 
-        * 615c744175e0b17acdf06f94ddd75e4e03b63fe4 retrotoon: when not t=movie or t=tvsearch then use t=search resolves #17399
-        * e9ae0b4830031c7bba72a2f04ecc827fdd438540 Update DateTimeUtilTests.cs
-        * 6467daf76ff2840f3fe3ca71a3a3e234e56fe7e3 Update CardigannIndexerHtmlTests.cs
-        * 25752bcfae753fb18751fbce840dab8e219bb3d2 krazyzone: ypdate cat, drop exp CA
-        * ece43857455d207adc84fb161ef098aa926e2eb1 add krazyzone-api resolves #12623
-        * 302ac0fc33385d95a63ad8ed45d205db020c309a add fyqtracker a French site. resolves #17397
-        * 8e7fba6029e76f352754530e7fcd99d948041710 Update seeduction.yml
-        * 986664af3e4fd60d1fd57222b02253a9ce1fe9f2 Rename Seeduction.yml to seeduction.yml (#17398)
-        * a503f4436f74602237e16eee8e61eb06cb30b9e2 Update Seeduction.yml
-        * 785a26911862aa7bd40fbf77e399aa659bfa07af Update Seeduction.yml
+        * 2a70c4ca16ea023e9ca21e4d053f797729331377 add yoruyuki a private site. resolves #17409
+        * ce5f16f09153a546ffac162e90fc371eb2774e71 torrentbd: fix login test selector
+        * d138bd5f48fb39cec94f76f7afb61797b060b3ac Revert "cathoderaytube: removed. resolves #12215"
+        * 15682beacc3aad6cc51f5cfbc944932fef0b2166 animelayer: fix definition for the new site layout (#17405)
+        * a9f242b06900a97acad9bfb6740002401c7bb009 uztracker: update cats
+        * 0e65ac405ebb8429dd38ca51cfcc639ef5657faf rutracker: update cats
+        * 84906ed1418b9118985aba98765c4e9cdae82b53 rgfootball: update cats
+        * e7d317fc5a8aa266747bfb42a0e3e91419c37619 assorted: fix Newtonsoft.Json.Linq  comment
+        * 4d8733e2950bb5077c594fdb8cfbf5c34e139aec seeduction: add activity config info
+        * 632fcc980df0715c8952bbfe2b01d802d68604bf mikan: switch to json api. resolves #12391
         <details><summary><b>See More</b></summary>
 
-        * 76b26775db99f06998099fb6a22eb9b1f573119a seeduction: oops, wrong version. resolves #17396
-        * b5aa3d9ce04707571ee6119ca61bcf8794a65573 btdirectory: new alt TLD
-        * 599ad9949a0b387b4cc15bfbbe1f50840ab34147 add seeduction a French site. resolves #17396
-        * a098c4c52c6d1a0ea00383934796ae25d33e6c7e opencd: update selectors resolves #11524
-        * bbe25d42bd040ac16911de2c156c34aac463627c novapt-api: oops, copy/paste domain error
-        * aaac6ecdb1d1a434cce26763548935bf4e826de6 arabp2p: fix missing results, movie titles and download limit (#17394)
+        * 94d3a42c2266d002a1c4ed2a5864d0e41a7295fe pornolab: update cats
+        * 2dde32967badd3730338bb8bf016840e8cdb6f2f marinetracker: new cats
+        * 5b90129dc31d25ebd17ab1dfec263124ac71ed08 secretcinema: fix removal on update [ #17402 ]
+        * 27ea0353136f3b02df29639f362ef8d119a39da6 fix(divxtotal): return the episodes of TV series (#17401)
 
-        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=18014&view=logs).</details>
-packaged_at: 2027-01-01T15:31:58.522128239Z
+        This list of changes was [auto generated](https://dev.azure.com/Jackett/Jackett/_build/results?buildId=18043&view=logs).</details>
+packaged_at: 2027-01-02T14:15:09.193772824Z
 reviews:
     - id: 26283
       source:
